@@ -15,7 +15,5 @@ package minif2f where
 lean_lib MiniF2F where
   globs := #[.submodules `MiniF2F]
 
-require "leanprover-community" / "mathlib"
-
 require "google-deepmind" / "formal_conjectures"
 
